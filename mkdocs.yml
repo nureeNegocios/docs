@@ -77,6 +77,7 @@ nav:
             - Componentes: app-nuree/arquitetura/decisoes/0002-componentes.md
             - Estilo Arquitetural: app-nuree/arquitetura/decisoes/0003-estilo.md
             - Envio por WhatsApp: app-nuree/arquitetura/decisoes/0004-whatsapp.md
+            - Rate limit por identidade: app-nuree/arquitetura/decisoes/0005-rate-limit.md
           - Características: app-nuree/arquitetura/caracteristicas.md
           - Componentes: app-nuree/arquitetura/componentes.md
           - Fitness functions: app-nuree/arquitetura/fitness-functions.md
